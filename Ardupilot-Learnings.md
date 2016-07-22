@@ -1,1 +1,1 @@
-This page has been set up by Marble to document learnings on the ardupilot projects* . 
+This page has been set up by Marble to document learnings on the ardupilot project. 
